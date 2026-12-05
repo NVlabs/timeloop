@@ -878,7 +878,14 @@ uint128_t RandomGenerator128::Next()
 // division with the smallest factor.
 void SmallestFactor(uint64_t n, uint64_t& factor, uint64_t& residue)
 {
-  for (uint64_t i = 2; i < n; i++)
+  // trial division by 2 and then check odd factors up to sqrt(n)
+  if (n > 2 && n % 2 == 0)
+  {
+    factor = 2;
+    residue = n / 2;
+    return;
+  }
+  for (uint64_t i = 3; i <= n / i; i += 2)
   {
     if (n % i == 0)
     {
