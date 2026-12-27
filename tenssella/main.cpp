@@ -236,7 +236,7 @@ void test_conv2d() {
 
   int P = 16, Q = 16, C = 16;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int P1 = 4, P2 = 4;
   int Q1 = 4, Q2 = 4;
   int C1 = 16, C2 = 1;
@@ -277,7 +277,7 @@ void test_MV_Fusion_Seq() {
 
   int M = 64, K = 64;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 8, M2 = 8;
   int K1 = 64, K2 = 1;
 
@@ -318,7 +318,7 @@ void test_MV_Fusion_GB() {
 
   int M = 64, K = 64;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 8, M2 = 8;
   int K1 = 64, K2 = 1;
 
@@ -359,7 +359,7 @@ void test_MV_4L() {
 
   int M = 64, K = 16;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 4, M2 = 4, M3 = 4;
   int K1 = 16, K2 = 1, K3 = 1;
 
@@ -491,7 +491,7 @@ void test_MV_Fusion() {
 
   int M = 64, K = 64;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 8, M2 = 8;
   int K1 = 64, K2 = 1;
 
@@ -532,7 +532,7 @@ void test_MV_reduction() {
 
   int M = 16, K = 32;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 16, M2 = 1;
   int K1 = 8, K2 = 4;
 
@@ -573,7 +573,7 @@ void test_MV() {
 
   int M = 16, K = 32;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 4, M2 = 4;
   int K1 = 32, K2 = 1;
 
@@ -611,7 +611,7 @@ void test_GEMM() {
 
   int M = 16, N = 28, K = 15;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 4, M2 = 4;
   int N1 = 7, N2 = 4;
   int K1 = 3, K2 = 5;

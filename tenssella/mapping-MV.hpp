@@ -586,7 +586,7 @@ shared_ptr<Binding> CreateBindingMV() {
 
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   //
@@ -635,7 +635,7 @@ shared_ptr<Binding> CreateBindingMV2Stages() {
 
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   //
@@ -745,7 +745,7 @@ shared_ptr<Binding> CreateBindingMV2StagesGB() {
 
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   //
@@ -784,7 +784,7 @@ shared_ptr<Binding> CreateBindingMV2StagesSeq() {
 
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   //

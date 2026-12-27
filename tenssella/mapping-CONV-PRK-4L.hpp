@@ -82,7 +82,7 @@ class Mapping_CONV_PRK_4L : public Mapping
 
     //
     // Binding of data-spaces to hardware instances. Note that hardware instances are
-    // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+    // indexed by *hardware* levels and not *tiling* levels (which are between
     // hardware levels).
     //
     binding_[4]["Weights"] = { "DRAM", 0 };
