@@ -78,7 +78,7 @@ map<string, MappingPtr> ConstructMappingMulti(isl_ctx* context,
 shared_ptr<Binding> CreateBinding() {
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
 
@@ -99,7 +99,7 @@ shared_ptr<Binding> CreateBinding() {
 shared_ptr<Binding> CreateBindingSeq() {
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   //std::map<std::string, std::map<int, Partition>> binding_;
@@ -117,7 +117,7 @@ shared_ptr<Binding> CreateBindingSeq() {
 shared_ptr<Binding> Create2StageBinding() {
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
 
@@ -146,7 +146,7 @@ shared_ptr<Binding> Create2StageBinding() {
 shared_ptr<Binding> Create2Stage3LevelBindingSeq() {
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
 
@@ -175,7 +175,7 @@ shared_ptr<Binding> Create2Stage3LevelBindingSeq() {
 shared_ptr<Binding> Create2Stage2LevelBindingSeq() {
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   shared_ptr<Binding> b = make_shared<Binding>();
@@ -198,7 +198,7 @@ shared_ptr<Binding> Create2Stage2LevelBindingSeq() {
 shared_ptr<Binding> Create2StageBindingSeqDiffID() {
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   shared_ptr<Binding> b = make_shared<Binding>();

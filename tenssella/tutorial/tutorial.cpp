@@ -37,7 +37,7 @@ void test_GEMM_EW() {
 
   int M = 16, N = 16, K = 16;
 
-  //The largest thred I can assign is 4x8
+  //The largest thread I can assign is 4x8
   int M1 = 4, M2 = 4;
   int N1 = 4, N2 = 4;
   int K1 = 16, K2 = 1;
@@ -152,7 +152,7 @@ shared_ptr<Binding> CreateBindingGEMM_Elemwise() {
 
   //
   // Binding of data-spaces to hardware instances. Note that hardware instances are
-  // indexed by *hardware* levels and not *tiling* levels (which are betweeen
+  // indexed by *hardware* levels and not *tiling* levels (which are between
   // hardware levels).
   //
   // The indexing logic is
